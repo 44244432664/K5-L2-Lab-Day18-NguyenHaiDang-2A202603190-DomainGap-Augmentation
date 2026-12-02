@@ -10,3 +10,6 @@ __pycache__/
 *.pt
 *.pth
 *.onnx
+
+# Local plans, notes, logs, and helper code (not course deliverables)
+/personal/

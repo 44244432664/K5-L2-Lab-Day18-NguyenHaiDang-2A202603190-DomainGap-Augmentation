@@ -1,0 +1,10 @@
+{
+  "note": "Reducing synthetic examples from 200 to 100 may limit synthetic domain bias.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
